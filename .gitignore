@@ -1,0 +1,14 @@
+# Downloaded and generated artifacts (02-get-artifacts.sh)
+firecracker
+jailer
+vmlinux
+rootfs.ext4
+rootfs.squashfs
+squashfs-root/
+vm_key
+vm_key.pub
+# Runtime files
+*.log
+*.out
+vm.snap
+vm.mem
